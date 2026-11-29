@@ -1,5 +1,7 @@
-
 require("dotenv").config();
+
+console.log("TOKEN:", process.env.DISCORD_TOKEN ? "読み込み成功" : "読み込み失敗");
+console.log("CLIENT_ID:", process.env.CLIENT_ID ? "読み込み成功" : "読み込み失敗");
 
 const {
   Client,
